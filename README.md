@@ -182,10 +182,20 @@
   </a>
 </p>
 
+### 📢 港美股交流群
+<p align="center">
+  <img src="其他/images/gm_grou.jpg" width="300" alt="赴港办卡群">
+</p>
+
+
+
+
 ### 📢 微信公众号
 扫描下方二维码，或者微信搜索关注 **「财哥笔记」**
 
-<img width="258" height="258" alt="smallqrcode_for_gh_f2c16cbc1e96_258" src="https://github.com/user-attachments/assets/8657fed8-e692-4b0d-8669-fb29700ff66c" alt="微信公众号: 财哥笔记"/>
+<p align="center">
+  <img src="./其他/images/caige_wechat.png" width="250" alt="财哥微信二维码">
+</p>
 
 <!-- 访问量统计 -->
 <img src="https://readme-counter.yangyzthinker.workers.dev/count?id=home" alt="" width="0" height="0" style="display:none;" />
